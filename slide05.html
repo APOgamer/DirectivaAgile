@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPP — Diapositiva 5</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .law-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .law-item {
+      display: flex; gap: 14px; align-items: flex-start;
+      padding: 12px 14px; border: 1px solid var(--border);
+      background: var(--white); cursor: pointer;
+      transition: border-color .2s, box-shadow .2s, transform .15s;
+    }
+    .law-item:hover { border-color: var(--crimson); box-shadow: 0 2px 14px rgba(165,28,48,.1); transform: translateX(3px); }
+    .law-code { font-family: 'Libre Baskerville', serif; font-size: 11.5px; font-weight: 700; color: var(--crimson); min-width: 148px; line-height: 1.4; flex-shrink: 0; }
+    .law-desc { font-size: 13.5px; color: var(--mid); line-height: 1.5; }
+    .law-year { font-size: 10px; color: #bbb; font-family: 'Libre Baskerville', serif; margin-top: 2px; }
+  </style>
+</head>
+<body>
+<div class="slide">
+  <div class="top-bar"></div>
+  <div class="header-band">
+    <span class="institution">Presidencia del Consejo de Ministros — PCM</span>
+    <span class="article-label">Artículo 3°</span>
+  </div>
+
+  <div class="content" style="padding-top:36px;">
+    <div class="tag animate-child" style="animation-delay:.05s">Fundamentos</div>
+    <h2 class="animate-child" style="animation-delay:.1s">Artículo 3° — Base Legal</h2>
+    <div class="divider animate-child" style="animation-delay:.15s"></div>
+    <p class="animate-child" style="animation-delay:.17s; margin-bottom:18px; font-size:14.5px;">Pasa el cursor sobre cada norma para ver su descripción y relevancia para la directiva.</p>
+
+    <div class="law-grid animate-child" style="animation-delay:.2s">
+
+      <div class="law-item"
+        data-tip-tag="Poder Ejecutivo"
+        data-tip-title="Ley N° 29158"
+        data-tip-body="Ley Orgánica del Poder Ejecutivo. Establece la estructura, organización y funciones del Poder Ejecutivo peruano. Habilita a la PCM para emitir directivas de alcance nacional.">
+        <div><div class="law-code">Ley N° 29158</div><div class="law-year">Ley Orgánica del Poder Ejecutivo</div></div>
+        <div class="law-desc">Estructura y funciones del Poder Ejecutivo</div>
+      </div>
+
+      <div class="law-item"
+        data-tip-tag="Informática del Estado"
+        data-tip-title="D. Leg. N° 604"
+        data-tip-body="Ley de Organización y Funciones del Sistema Nacional de Informática. Regula el uso de tecnologías de información en el Estado peruano y establece las bases del gobierno electrónico.">
+        <div><div class="law-code">D. Leg. N° 604</div><div class="law-year">Sistema Nacional de Informática</div></div>
+        <div class="law-desc">Uso de TI en el Estado peruano</div>
+      </div>
+
+      <div class="law-item"
+        data-tip-tag="Propiedad Intelectual"
+        data-tip-title="D. Leg. N° 822"
+        data-tip-body="Ley sobre el Derecho de Autor. Regula la propiedad intelectual del software. Define quién es titular de los derechos sobre el código fuente y bajo qué condiciones puede distribuirse.">
+        <div><div class="law-code">D. Leg. N° 822</div><div class="law-year">Derecho de Autor</div></div>
+        <div class="law-desc">Propiedad intelectual del software</div>
+      </div>
+
+      <div class="law-item"
+        data-tip-tag="Marco principal"
+        data-tip-title="D. Leg. N° 1412"
+        data-tip-body="Ley de Gobierno Digital. Marco normativo principal que habilita la directiva SPP. Establece los principios, derechos y obligaciones del gobierno digital en el Perú, incluyendo el uso de software libre y abierto.">
+        <div><div class="law-code">D. Leg. N° 1412</div><div class="law-year">Gobierno Digital</div></div>
+        <div class="law-desc">Marco principal del gobierno digital</div>
+      </div>
+
+      <div class="law-item"
+        data-tip-tag="Agenda Digital"
+        data-tip-title="D.S. N° 066-2011-PCM"
+        data-tip-body="Agenda Digital Peruana 2.0. Establece los objetivos estratégicos de la política de gobierno digital, incluyendo el fomento del software libre y la interoperabilidad entre entidades del Estado.">
+        <div><div class="law-code">D.S. N° 066-2011-PCM</div><div class="law-year">Agenda Digital 2.0</div></div>
+        <div class="law-desc">Objetivos estratégicos de gobierno digital</div>
+      </div>
+
+      <div class="law-item"
+        data-tip-tag="Organización PCM"
+        data-tip-title="D.S. N° 022-2017-PCM"
+        data-tip-body="Reglamento de Organización y Funciones de la PCM. Define las competencias institucionales de la Presidencia del Consejo de Ministros y de la Secretaría de Gobierno Digital.">
+        <div><div class="law-code">D.S. N° 022-2017-PCM</div><div class="law-year">ROF de la PCM</div></div>
+        <div class="law-desc">Competencias de la PCM y SEGDI</div>
+      </div>
+
+      <div class="law-item"
+        data-tip-tag="Creación del Portal"
+        data-tip-title="D.S. N° 051-2018-PCM"
+        data-tip-body="Decreto que crea el Portal de Software Público Peruano (PSPP). Establece la obligación de las entidades de publicar y compartir software desarrollado con fondos públicos a través del portal oficial.">
+        <div><div class="law-code">D.S. N° 051-2018-PCM</div><div class="law-year">Creación del PSPP</div></div>
+        <div class="law-desc">Crea el Portal de Software Público Peruano</div>
+      </div>
+
+      <div class="law-item"
+        data-tip-tag="Gobierno Digital"
+        data-tip-title="D.S. N° 118-2018-PCM"
+        data-tip-body="Decreto Supremo sobre Gobierno Digital. Complementa el marco normativo del D. Leg. N° 1412 y establece disposiciones específicas para la implementación del gobierno digital en las entidades públicas.">
+        <div><div class="law-code">D.S. N° 118-2018-PCM</div><div class="law-year">Gobierno Digital</div></div>
+        <div class="law-desc">Disposiciones de implementación digital</div>
+      </div>
+
+      <div class="law-item" style="grid-column: 1 / -1;"
+        data-tip-tag="Procedimiento Administrativo"
+        data-tip-title="D.S. N° 004-2019-JUS"
+        data-tip-body="Texto Único Ordenado de la Ley N° 27444 — Ley del Procedimiento Administrativo General. Regula los procedimientos administrativos que deben seguir las entidades públicas, incluyendo los plazos y requisitos formales de la directiva SPP.">
+        <div><div class="law-code">D.S. N° 004-2019-JUS</div><div class="law-year">Procedimiento Administrativo General</div></div>
+        <div class="law-desc">Plazos y requisitos formales de los procedimientos administrativos</div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer">
+    <span class="footer-left">Software Público Peruano</span>
+    <div class="nav-links"><a href="slide04.html">Anterior</a><a href="slide06.html">Siguiente</a></div>
+    <span class="slide-num">05 / 15</span>
+  </div>
+</div>
+<script src="tooltip.js"></script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPP — Diapositiva 6</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .scope-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; margin-top: 8px; }
+    .scope-item {
+      background: var(--white); border: 1px solid var(--border);
+      padding: 20px 18px; cursor: pointer;
+      transition: box-shadow .2s, transform .2s, border-color .2s;
+    }
+    .scope-item:hover { box-shadow: 0 4px 20px rgba(165,28,48,.1); transform: translateY(-2px); border-color: var(--crimson); }
+    .scope-icon { font-family: 'Libre Baskerville', serif; font-size: 28px; font-weight: 700; color: var(--border); margin-bottom: 10px; transition: color .2s; }
+    .scope-item:hover .scope-icon { color: var(--crimson); }
+    .scope-title { font-family: 'Libre Baskerville', serif; font-size: 14px; font-weight: 700; color: var(--dark); margin-bottom: 6px; }
+    .scope-desc { font-size: 13px; color: var(--mid); line-height: 1.6; }
+  </style>
+</head>
+<body>
+<div class="slide">
+  <div class="top-bar"></div>
+  <div class="header-band">
+    <span class="institution">Presidencia del Consejo de Ministros — PCM</span>
+    <span class="article-label">Artículo 4°</span>
+  </div>
+
+  <div class="content">
+    <div class="tag animate-child" style="animation-delay:.05s">Fundamentos</div>
+    <h2 class="animate-child" style="animation-delay:.1s">Artículo 4° — Alcance</h2>
+    <div class="divider animate-child" style="animation-delay:.15s"></div>
+
+    <p class="animate-child" style="animation-delay:.2s; margin-bottom:22px; max-width:860px;">
+      Aplica a <strong style="color:var(--dark)">todas las entidades de la Administración Pública</strong>, con las excepciones legales específicas contempladas en la normativa vigente. Pasa el cursor sobre cada nivel para más detalle.
+    </p>
+
+    <div class="scope-grid animate-child" style="animation-delay:.25s">
+      <div class="scope-item"
+        data-tip-tag="Nivel I"
+        data-tip-title="Gobierno Nacional"
+        data-tip-body="Incluye los 19 ministerios, organismos públicos ejecutores, organismos reguladores, organismos técnicos especializados y programas del Poder Ejecutivo. Todos están obligados a cumplir la directiva.">
+        <div class="scope-icon">I</div>
+        <div class="scope-title">Gobierno Nacional</div>
+        <div class="scope-desc">Ministerios y organismos públicos del Poder Ejecutivo.</div>
+      </div>
+      <div class="scope-item"
+        data-tip-tag="Nivel II"
+        data-tip-title="Gobiernos Regionales"
+        data-tip-body="Los 25 gobiernos regionales del Perú y sus organismos dependientes, incluyendo gerencias regionales y unidades ejecutoras. Deben publicar y reutilizar software a través del PSPP.">
+        <div class="scope-icon">II</div>
+        <div class="scope-title">Gobiernos Regionales</div>
+        <div class="scope-desc">Los 25 gobiernos regionales y sus organismos dependientes.</div>
+      </div>
+      <div class="scope-item"
+        data-tip-tag="Nivel III"
+        data-tip-title="Gobiernos Locales"
+        data-tip-body="Municipalidades provinciales y distritales a nivel nacional. Pueden beneficiarse especialmente del SPP al acceder a soluciones desarrolladas por entidades con mayor capacidad técnica.">
+        <div class="scope-icon">III</div>
+        <div class="scope-title">Gobiernos Locales</div>
+        <div class="scope-desc">Municipalidades provinciales y distritales a nivel nacional.</div>
+      </div>
+      <div class="scope-item"
+        data-tip-tag="Actor interno"
+        data-tip-title="Desarrolladores internos"
+        data-tip-body="Equipos de TI de las entidades que desarrollen o mantengan software con fondos públicos. El software que produzcan debe ser evaluado para su posible publicación en el PSPP.">
+        <div class="scope-icon">IV</div>
+        <div class="scope-title">Desarrolladores internos</div>
+        <div class="scope-desc">Equipos de TI de las entidades que desarrollen software con fondos públicos.</div>
+      </div>
+      <div class="scope-item"
+        data-tip-tag="Actor externo"
+        data-tip-title="Proveedores externos"
+        data-tip-body="Empresas privadas contratadas para desarrollar software en nombre del Estado. Los contratos deben incluir cláusulas que cedan los derechos del software al Estado para permitir su publicación en el PSPP.">
+        <div class="scope-icon">V</div>
+        <div class="scope-title">Proveedores externos</div>
+        <div class="scope-desc">Empresas privadas que desarrollen software para el Estado bajo contrato.</div>
+      </div>
+      <div class="scope-item"
+        data-tip-tag="Importante"
+        data-tip-title="Excepciones legales"
+        data-tip-body="La directiva contempla excepciones para software con restricciones de seguridad nacional, propiedad intelectual de terceros no cedida, información clasificada o código ofuscado. Ver Art. 10° para el detalle completo.">
+        <div class="scope-icon" style="color:var(--accent)">!</div>
+        <div class="scope-title" style="color:var(--accent)">Excepciones</div>
+        <div class="scope-desc">Existen excepciones legales específicas contempladas en la normativa vigente.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span class="footer-left">Software Público Peruano</span>
+    <div class="nav-links"><a href="slide05.html">Anterior</a><a href="slide07.html">Siguiente</a></div>
+    <span class="slide-num">06 / 15</span>
+  </div>
+</div>
+<script src="tooltip.js"></script>
+</body>
+</html>

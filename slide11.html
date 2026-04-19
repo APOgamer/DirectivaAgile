@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPP — Diapositiva 11</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .resp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  </style>
+</head>
+<body>
+<div class="slide">
+  <div class="top-bar"></div>
+  <div class="header-band">
+    <span class="institution">Presidencia del Consejo de Ministros — PCM</span>
+    <span class="article-label">Artículo 9°</span>
+  </div>
+
+  <div class="content" style="padding-top:36px;">
+    <div class="tag animate-child" style="animation-delay:.05s">Responsabilidades</div>
+    <h2 class="animate-child" style="animation-delay:.1s">Artículo 9° — Responsabilidades</h2>
+    <div class="divider animate-child" style="animation-delay:.15s"></div>
+
+    <div class="resp-grid animate-child" style="animation-delay:.2s">
+      <div class="resp-card"
+        data-tip-tag="Art. 9.1"
+        data-tip-title="Secretaría de Gobierno Digital"
+        data-tip-body="Órgano rector del PSPP. Gestiona el portal, publica el catálogo, promueve comunidades, gestiona repositorios y brinda soporte técnico. Valida cada software antes de su publicación."
+        onclick="showModal('modal-resp','Secretaría de Gobierno Digital','Art. 9.1 — Responsabilidades: gestionar el PSPP, publicar y mantener el catálogo, promover comunidades de usuarios, gestionar repositorios de código fuente, brindar soporte técnico a las entidades, y validar cada software antes de su publicación en el catálogo público.')">
+        <div class="resp-role">Secretaría de Gobierno Digital</div>
+        <ul>
+          <li data-tip-tag="SEGDI" data-tip-title="Gestionar el PSPP" data-tip-body="Administra la plataforma técnica del portal, garantizando su disponibilidad, seguridad y actualización continua.">Gestionar el PSPP y publicar catálogo.</li>
+          <li data-tip-tag="SEGDI" data-tip-title="Promover comunidades" data-tip-body="Fomenta grupos de usuarios y desarrolladores que colaboran en la mejora y mantenimiento del software publicado.">Promover comunidades de usuarios.</li>
+          <li data-tip-tag="SEGDI" data-tip-title="Gestionar repositorios" data-tip-body="Administra los repositorios de código fuente y documentación técnica de todos los SPP publicados.">Gestionar repositorios de código fuente.</li>
+          <li data-tip-tag="SEGDI" data-tip-title="Soporte técnico" data-tip-body="Brinda asistencia técnica a las entidades durante el proceso de publicación y uso del software.">Brindar soporte técnico a las entidades.</li>
+        </ul>
+      </div>
+      <div class="resp-card"
+        data-tip-tag="Art. 9.2"
+        data-tip-title="Entidad titular"
+        data-tip-body="Entidad dueña del software. Debe designar un responsable, garantizar seguridad de datos, usar estándares abiertos, definir la licencia y facilitar la publicación en el PSPP."
+        onclick="showModal('modal-resp','Entidad titular','Art. 9.2 — Responsabilidades: designar un funcionario responsable del software, garantizar la seguridad y protección de datos personales, cumplir con los estándares abiertos establecidos por la SEGDI, definir la licencia de uso aplicable, y facilitar el proceso de publicación en el portal.')">
+        <div class="resp-role">Entidad titular</div>
+        <ul>
+          <li data-tip-tag="Titular" data-tip-title="Designar responsable" data-tip-body="Debe nombrar formalmente un funcionario responsable que actúe como punto de contacto ante la SEGDI para todo lo relacionado con el software publicado.">Designar un funcionario responsable.</li>
+          <li data-tip-tag="Titular" data-tip-title="Seguridad y datos" data-tip-body="Garantizar que el software no expone datos personales ni vulnerabilidades de seguridad que puedan comprometer a las entidades usuarias.">Garantizar seguridad y protección de datos.</li>
+          <li data-tip-tag="Titular" data-tip-title="Estándares abiertos" data-tip-body="El software debe cumplir los estándares de interoperabilidad y apertura definidos por la SEGDI para garantizar su compatibilidad con otros sistemas del Estado.">Cumplir estándares abiertos establecidos.</li>
+          <li data-tip-tag="Titular" data-tip-title="Definir licencia" data-tip-body="Seleccionar y declarar la licencia libre o abierta bajo la cual se distribuye el software (GPL, MIT, Apache, etc.) antes de iniciar el proceso de publicación.">Definir la licencia de uso del software.</li>
+        </ul>
+      </div>
+      <div class="resp-card"
+        data-tip-tag="Art. 9.3"
+        data-tip-title="Usuario del SPP"
+        data-tip-body="Entidad que descarga y usa el software. Asume costos de implementación, respeta la licencia y gestiona el mantenimiento en su propio entorno institucional."
+        onclick="showModal('modal-resp','Usuario del SPP','Art. 9.3 — Responsabilidades: asumir los costos de implementación y adaptación del software en su entidad, respetar íntegramente los términos de la licencia aceptada, gestionar el mantenimiento en su propio entorno, y reportar incidencias o mejoras al titular del software.')">
+        <div class="resp-role">Usuario del SPP</div>
+        <ul>
+          <li data-tip-tag="Usuario" data-tip-title="Asumir costos" data-tip-body="El acceso al software es gratuito, pero la entidad usuaria asume los costos de implementación, adaptación, infraestructura y mantenimiento en su propio entorno.">Asumir costos de implementación.</li>
+          <li data-tip-tag="Usuario" data-tip-title="Respetar licencia" data-tip-body="Debe cumplir íntegramente los términos de la licencia aceptada al momento de la solicitud. Cualquier modificación debe respetar las condiciones de redistribución de la licencia.">Respetar los términos de la licencia.</li>
+          <li data-tip-tag="Usuario" data-tip-title="Gestionar mantenimiento" data-tip-body="La entidad usuaria es responsable del mantenimiento del software en su propio entorno. La entidad titular no está obligada a brindar soporte a los usuarios.">Gestionar mantenimiento en su entidad.</li>
+          <li data-tip-tag="Usuario" data-tip-title="Reportar incidencias" data-tip-body="Debe reportar errores, vulnerabilidades o mejoras identificadas al titular del software a través del portal, contribuyendo a la mejora del ecosistema SPP.">Reportar incidencias al titular.</li>
+        </ul>
+      </div>
+      <div class="resp-card"
+        data-tip-tag="Art. 9.4"
+        data-tip-title="Funcionario responsable"
+        data-tip-body="Persona designada por la entidad titular. Registra el software, valida requisitos, coordina la publicación con la SEGDI y mantiene actualizadas las versiones publicadas."
+        onclick="showModal('modal-resp','Funcionario responsable','Art. 9.4 — Responsabilidades: registrar el software en el portal completando todos los metadatos requeridos, validar que cumple los requisitos técnicos y legales del Art. 11°, coordinar el proceso de publicación con la SEGDI, y mantener actualizadas las versiones del software publicado.')">
+        <div class="resp-role">Funcionario responsable</div>
+        <ul>
+          <li data-tip-tag="Funcionario" data-tip-title="Registrar software" data-tip-body="Completa el formulario de registro en el portal con todos los metadatos requeridos: nombre, versión, descripción, tecnologías, licencia y documentación adjunta.">Registrar el software en el portal.</li>
+          <li data-tip-tag="Funcionario" data-tip-title="Validar requisitos" data-tip-body="Verifica que el software cumple los 4 requisitos técnicos y los 4 requisitos legales del Art. 11° antes de iniciar el proceso de publicación.">Validar requisitos técnicos y legales.</li>
+          <li data-tip-tag="Funcionario" data-tip-title="Coordinar publicación" data-tip-body="Actúa como enlace entre la entidad titular y la SEGDI durante el proceso de evaluación. Atiende las observaciones en el plazo de 20 días establecido.">Coordinar la publicación con la SEGDI.</li>
+          <li data-tip-tag="Funcionario" data-tip-title="Actualizar versiones" data-tip-body="Mantiene actualizadas las versiones del software publicado, subiendo nuevas versiones con su documentación correspondiente cuando hay mejoras o correcciones.">Actualizar versiones publicadas.</li>
+        </ul>
+      </div>
+    </div>
+    <p style="font-size:12px; color:#aaa; margin-top:14px;">Pasa el cursor sobre cada ítem para ver el detalle. Haz clic en la tarjeta para ver el resumen completo.</p>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal-overlay" id="modal-resp">
+    <div class="modal-box">
+      <button class="modal-close" onclick="document.getElementById('modal-resp').classList.remove('open')">&times;</button>
+      <div class="modal-label">Responsabilidades</div>
+      <div class="modal-title" id="modal-resp-title"></div>
+      <div class="divider" style="margin:12px 0 18px;"></div>
+      <div class="modal-body" id="modal-resp-body"></div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span class="footer-left">Software Público Peruano</span>
+    <div class="nav-links"><a href="slide10.html">Anterior</a><a href="slide12.html">Siguiente</a></div>
+    <span class="slide-num">11 / 15</span>
+  </div>
+</div>
+<script>
+function showModal(id, title, body) {
+  document.getElementById('modal-resp-title').textContent = title;
+  document.getElementById('modal-resp-body').textContent = body;
+  document.getElementById(id).classList.add('open');
+}
+</script>
+<script src="tooltip.js"></script>
+</body>
+</html>

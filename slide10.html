@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPP — Diapositiva 10</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="slide">
+  <div class="top-bar"></div>
+  <div class="header-band">
+    <span class="institution">Presidencia del Consejo de Ministros — PCM</span>
+    <span class="article-label">Artículo 8°</span>
+  </div>
+
+  <div class="content" style="padding-top:36px;">
+    <div class="tag animate-child" style="animation-delay:.05s">Gestión</div>
+    <h2 class="animate-child" style="animation-delay:.1s">Artículo 8° — Características del SPP</h2>
+    <div class="divider animate-child" style="animation-delay:.15s"></div>
+
+    <div class="two-col animate-child" style="animation-delay:.2s">
+      <div>
+        <div class="char-grid">
+          <div class="char-item"
+            data-tip-tag="Art. 8° — Característica"
+            data-tip-title="Titularidad pública"
+            data-tip-body="El software debe pertenecer al Estado peruano. La entidad debe acreditar que fue desarrollado internamente o adquirido con fondos públicos, con derechos suficientes para su distribución libre."
+            onclick="showModal('modal-char','Titularidad pública','El software debe pertenecer al Estado peruano. La entidad debe acreditar que fue desarrollado internamente o adquirido con fondos públicos, y que cuenta con los derechos suficientes para su distribución.')">
+            <div class="char-label">Titularidad pública</div>
+            <div class="char-desc">Pertenece al Estado, desarrollado o adquirido con fondos públicos.</div>
+          </div>
+          <div class="char-item"
+            data-tip-tag="Art. 8° — Característica"
+            data-tip-title="Código abierto"
+            data-tip-body="El código fuente completo debe estar disponible para revisión, adaptación y redistribución dentro del ecosistema estatal. Garantiza transparencia y posibilidad de mejora colaborativa entre entidades."
+            onclick="showModal('modal-char','Código abierto','El código fuente debe estar disponible para revisión, adaptación y redistribución dentro del ecosistema estatal. Esto garantiza la transparencia y la posibilidad de mejora colaborativa.')">
+            <div class="char-label">Código abierto</div>
+            <div class="char-desc">Código fuente disponible para revisión y adaptación dentro del ecosistema estatal.</div>
+          </div>
+          <div class="char-item"
+            data-tip-tag="Art. 8° — Característica"
+            data-tip-title="Reutilizable"
+            data-tip-body="El software debe ser adaptable a distintos contextos institucionales. Las entidades usuarias pueden modificarlo dentro de los términos de la licencia para ajustarlo a sus necesidades específicas."
+            onclick="showModal('modal-char','Reutilizable','El software debe ser adaptable a distintos contextos institucionales. Las entidades usuarias pueden modificarlo dentro de los términos de la licencia para ajustarlo a sus necesidades.')">
+            <div class="char-label">Reutilizable</div>
+            <div class="char-desc">Adaptable a distintos contextos institucionales sin desarrollo desde cero.</div>
+          </div>
+          <div class="char-item" style="border-top-color:var(--accent);"
+            data-tip-tag="Art. 8° — Documentación"
+            data-tip-title="Documentado (4 obligatorios)"
+            data-tip-body="Son obligatorios: diccionario de datos, manual de usuario, documentación técnica y manual de instalación. Opcionalmente: arquitectura del sistema, casos de uso y pruebas funcionales."
+            onclick="showModal('modal-char','Documentación mínima obligatoria','El SPP debe incluir como mínimo: diccionario de datos, manual de usuario, documentación técnica completa y manual de instalación. Sin esta documentación no puede ser publicado en el portal.')">
+            <div class="char-label" style="color:var(--accent)">Documentado</div>
+            <div class="char-desc">Con documentación mínima obligatoria completa (4 documentos).</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div style="background:var(--white); border:1px solid var(--border); padding:22px 22px; margin-bottom:14px;">
+          <div style="font-size:10px; letter-spacing:2px; text-transform:uppercase; color:var(--crimson); font-family:'Libre Baskerville',serif; margin-bottom:14px;">Documentación mínima obligatoria</div>
+          <ul class="body-list">
+            <li
+              data-tip-tag="Documentación obligatoria"
+              data-tip-title="Diccionario de datos"
+              data-tip-body="Describe la estructura de la base de datos del software: tablas, campos, tipos de datos, relaciones y restricciones. Es obligatorio para que otras entidades puedan entender y adaptar el modelo de datos.">Diccionario de datos</li>
+            <li
+              data-tip-tag="Documentación obligatoria"
+              data-tip-title="Manual de usuario"
+              data-tip-body="Guía completa para el usuario final del sistema. Debe incluir instrucciones de uso, capturas de pantalla, flujos de trabajo y descripción de todas las funcionalidades disponibles.">Manual de usuario</li>
+            <li
+              data-tip-tag="Documentación obligatoria"
+              data-tip-title="Documentación técnica"
+              data-tip-body="Especificaciones técnicas del sistema: arquitectura, tecnologías utilizadas, dependencias, APIs, modelo de datos y cualquier información necesaria para que un desarrollador pueda entender y modificar el software.">Documentación técnica</li>
+            <li
+              data-tip-tag="Documentación obligatoria"
+              data-tip-title="Manual de instalación"
+              data-tip-body="Instrucciones paso a paso para instalar, configurar y poner en marcha el software. Debe incluir requisitos de hardware y software, variables de entorno, configuración de base de datos y pasos de verificación.">Manual de instalación</li>
+          </ul>
+        </div>
+        <div style="background:var(--white); border:1px solid var(--border); border-left:3px solid var(--accent); padding:14px 18px; margin-bottom:14px;">
+          <div style="font-size:10px; letter-spacing:2px; text-transform:uppercase; color:var(--accent); font-family:'Libre Baskerville',serif; margin-bottom:10px;">Documentación opcional</div>
+          <ul class="body-list" style="gap:7px;">
+            <li style="font-size:14px;"
+              data-tip-tag="Documentación opcional"
+              data-tip-title="Arquitectura del sistema"
+              data-tip-body="Diagrama y descripción de la arquitectura técnica del software: capas, componentes, patrones de diseño y flujo de datos. Facilita la comprensión del sistema para equipos técnicos.">Arquitectura del sistema</li>
+            <li style="font-size:14px;"
+              data-tip-tag="Documentación opcional"
+              data-tip-title="Casos de uso"
+              data-tip-body="Descripción de los escenarios de uso del software desde la perspectiva del usuario. Ayuda a las entidades a evaluar si el software se adapta a sus necesidades antes de solicitarlo.">Casos de uso</li>
+            <li style="font-size:14px;"
+              data-tip-tag="Documentación opcional"
+              data-tip-title="Pruebas funcionales"
+              data-tip-body="Documentación de las pruebas realizadas al software: casos de prueba, resultados esperados y resultados obtenidos. Acredita la calidad y estabilidad del software publicado.">Pruebas funcionales</li>
+          </ul>
+        </div>
+        <button class="info-trigger"
+          data-tip-tag="Licencia"
+          data-tip-title="Ver requisito de licencia"
+          data-tip-body="Todo SPP debe tener una licencia libre o abierta (GPL, MIT, Apache, LGPL, etc.) que garantice las 4 libertades: uso, acceso al código, modificación y redistribución."
+          onclick="showModal('modal-char','Licencia del SPP','Todo software publicado en el portal debe contar con una licencia libre o abierta que garantice las libertades de uso, modificación y distribución. La entidad titular define la licencia aplicable antes de la publicación.')">
+          Ver requisito de licencia
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal genérico -->
+  <div class="modal-overlay" id="modal-char">
+    <div class="modal-box">
+      <button class="modal-close" onclick="document.getElementById('modal-char').classList.remove('open')">&times;</button>
+      <div class="modal-label" id="modal-char-label">Detalle</div>
+      <div class="modal-title" id="modal-char-title"></div>
+      <div class="divider" style="margin:12px 0 18px;"></div>
+      <div class="modal-body" id="modal-char-body"></div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span class="footer-left">Software Público Peruano</span>
+    <div class="nav-links"><a href="slide09.html">Anterior</a><a href="slide11.html">Siguiente</a></div>
+    <span class="slide-num">10 / 15</span>
+  </div>
+</div>
+<script>
+function showModal(id, title, body) {
+  document.getElementById('modal-char-title').textContent = title;
+  document.getElementById('modal-char-body').textContent = body;
+  document.getElementById(id).classList.add('open');
+}
+</script>
+<script src="tooltip.js"></script>
+</body>
+</html>

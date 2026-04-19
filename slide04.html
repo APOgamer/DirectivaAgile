@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPP — Diapositiva 4</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .fin-card {
+      background: var(--white); border: 1px solid var(--border);
+      border-top: 3px solid var(--crimson); padding: 22px 24px;
+      cursor: pointer; transition: box-shadow .2s, transform .2s;
+      position: relative; overflow: hidden;
+    }
+    .fin-card::before {
+      content: ''; position: absolute; left: 0; top: 0; bottom: 0;
+      width: 0; background: rgba(165,28,48,0.04);
+      transition: width .3s var(--ease);
+    }
+    .fin-card:hover::before { width: 100%; }
+    .fin-card:hover { box-shadow: 0 4px 24px rgba(165,28,48,0.12); transform: translateY(-2px); }
+    .fin-num { font-family: 'Libre Baskerville', serif; font-size: 32px; font-weight: 700; color: var(--border); line-height: 1; margin-bottom: 10px; transition: color .2s; }
+    .fin-card:hover .fin-num { color: var(--crimson); }
+    .fin-title { font-family: 'Libre Baskerville', serif; font-size: 15px; font-weight: 700; color: var(--dark); margin-bottom: 8px; }
+    .fin-desc { font-size: 14px; color: var(--mid); line-height: 1.65; }
+  </style>
+</head>
+<body>
+<div class="slide">
+  <div class="top-bar"></div>
+  <div class="header-band">
+    <span class="institution">Presidencia del Consejo de Ministros — PCM</span>
+    <span class="article-label">Artículo 2°</span>
+  </div>
+
+  <div class="content">
+    <div class="tag animate-child" style="animation-delay:.05s">Fundamentos</div>
+    <h2 class="animate-child" style="animation-delay:.1s">Artículo 2° — Finalidad</h2>
+    <div class="divider animate-child" style="animation-delay:.15s"></div>
+
+    <div style="display:grid; grid-template-columns:1fr 1fr 1fr 1fr; gap:16px;" class="animate-child" style="animation-delay:.2s">
+      <div class="fin-card"
+        data-tip-tag="Finalidad 01"
+        data-tip-title="Optimización de recursos"
+        data-tip-body="El Estado peruano invierte millones en desarrollo de software. La directiva busca que ese software sea reutilizado por otras entidades, maximizando el retorno de la inversión pública en tecnología.">
+        <div class="fin-num">01</div>
+        <div class="fin-title">Optimización de recursos</div>
+        <div class="fin-desc">Optimizar los recursos del Estado promoviendo la reutilización de software entre entidades públicas.</div>
+      </div>
+      <div class="fin-card"
+        data-tip-tag="Finalidad 02"
+        data-tip-title="Reducción de duplicidad"
+        data-tip-body="Sin la directiva, múltiples entidades desarrollan sistemas similares (RRHH, contabilidad, trámites) de forma independiente. El SPP evita este gasto duplicado al poner esas soluciones a disposición de todas las entidades.">
+        <div class="fin-num">02</div>
+        <div class="fin-title">Reducción de duplicidad</div>
+        <div class="fin-desc">Reducir la duplicidad de esfuerzos y gastos en desarrollo de software en la administración pública.</div>
+      </div>
+      <div class="fin-card"
+        data-tip-tag="Finalidad 03"
+        data-tip-title="Transformación digital"
+        data-tip-body="La directiva es un instrumento de la política de Gobierno Digital (D. Leg. N° 1412). Al compartir software, el Estado acelera su digitalización y mejora los servicios al ciudadano con menor inversión.">
+        <div class="fin-num">03</div>
+        <div class="fin-title">Transformación digital</div>
+        <div class="fin-desc">Promover la transformación digital del Estado mediante el intercambio de soluciones tecnológicas.</div>
+      </div>
+      <div class="fin-card"
+        data-tip-tag="Finalidad 04"
+        data-tip-title="Mejora en la eficiencia"
+        data-tip-body="Al reutilizar software probado en producción, las entidades reducen tiempos de implementación, errores y costos de mantenimiento, mejorando la eficiencia operativa del Estado.">
+        <div class="fin-num">04</div>
+        <div class="fin-title">Mejora en la eficiencia</div>
+        <div class="fin-desc">Mejorar la eficiencia del Estado mediante soluciones tecnológicas ya probadas en producción.</div>
+      </div>
+    </div>
+
+    <div class="highlight-box animate-child" style="animation-delay:.3s; margin-top:20px;">
+      <p>La finalidad de la directiva se alinea con la política nacional de Gobierno Digital: un Estado más eficiente, colaborativo y orientado al ciudadano mediante el uso inteligente de la tecnología.</p>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span class="footer-left">Software Público Peruano</span>
+    <div class="nav-links"><a href="slide03.html">Anterior</a><a href="slide05.html">Siguiente</a></div>
+    <span class="slide-num">04 / 15</span>
+  </div>
+</div>
+<script src="tooltip.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPP — Diapositiva 14</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .step-list li { cursor: pointer; transition: background .15s; padding: 10px 8px; border-radius: 0; }
+    .step-list li:hover { background: rgba(165,28,48,.04); }
+    .step-list li:hover .step-num { background: var(--accent); }
+  </style>
+</head>
+<body>
+<div class="slide">
+  <div class="top-bar"></div>
+  <div class="header-band">
+    <span class="institution">Presidencia del Consejo de Ministros — PCM</span>
+    <span class="article-label">Artículo 12°</span>
+  </div>
+
+  <div class="content">
+    <div class="tag animate-child" style="animation-delay:.05s">Procedimientos</div>
+    <h2 class="animate-child" style="animation-delay:.1s">Artículo 12° — Procedimiento para solicitar un SPP</h2>
+    <div class="divider animate-child" style="animation-delay:.15s"></div>
+
+    <div class="two-col animate-child" style="animation-delay:.2s">
+      <div>
+        <p style="margin-bottom:22px; font-size:15px;">Pasos que debe seguir una entidad para acceder a un software ya publicado en el Portal SPP:</p>
+        <ol class="step-list">
+          <li
+            data-tip-tag="Paso 1"
+            data-tip-title="Registro en el Portal SPP"
+            data-tip-body="La entidad debe registrarse en el PSPP con sus credenciales institucionales. Si no tiene cuenta, debe solicitarla a la SEGDI. El registro es gratuito y obligatorio para acceder al catálogo."
+            onclick="showModal('modal-sol','Paso 1 — Registro en el portal','La entidad debe registrarse en el Portal SPP con sus credenciales institucionales. Si no tiene cuenta, debe solicitarla a la Secretaría de Gobierno Digital.')">
+            <span class="step-num">1</span>
+            <span>Registro en el Portal SPP con credenciales institucionales.</span>
+          </li>
+          <li
+            data-tip-tag="Paso 2"
+            data-tip-title="Búsqueda en catálogo"
+            data-tip-body="Explorar el catálogo del portal usando filtros por categoría, funcionalidad, entidad titular o tecnología. El catálogo incluye descripción, documentación y condiciones de licencia de cada software disponible."
+            onclick="showModal('modal-sol','Paso 2 — Búsqueda en catálogo','Explorar el catálogo del portal usando filtros por categoría, funcionalidad o entidad titular para identificar el software que mejor se adapta a las necesidades institucionales.')">
+            <span class="step-num">2</span>
+            <span>Búsqueda del software de interés en el catálogo.</span>
+          </li>
+          <li
+            data-tip-tag="Paso 3"
+            data-tip-title="Solicitud justificada"
+            data-tip-body="Completar el formulario de solicitud indicando el uso previsto del software y la justificación institucional. La solicitud queda registrada en el sistema y es visible para la entidad titular."
+            onclick="showModal('modal-sol','Paso 3 — Solicitud justificada','Completar el formulario de solicitud indicando el uso previsto del software y la justificación institucional. La solicitud queda registrada en el sistema del portal.')">
+            <span class="step-num">3</span>
+            <span>Solicitud justificada indicando el uso previsto.</span>
+          </li>
+          <li
+            data-tip-tag="Paso 4"
+            data-tip-title="Entrega de accesos"
+            data-tip-body="Una vez aprobada la solicitud, la entidad titular o la SEGDI entrega los accesos al código fuente, documentación técnica, manual de usuario y demás recursos del software solicitado."
+            onclick="showModal('modal-sol','Paso 4 — Entrega de accesos','Una vez aprobada la solicitud, la entidad titular o la Secretaría de Gobierno Digital entrega los accesos al código fuente, documentación y demás recursos del software solicitado.')">
+            <span class="step-num">4</span>
+            <span>Entrega de accesos al código fuente y documentación.</span>
+          </li>
+        </ol>
+      </div>
+      <div>
+        <div class="highlight-box" style="margin-bottom:16px;">
+          <h3>Responsabilidad del solicitante</h3>
+          <p>La entidad solicitante asume los costos de implementación y adaptación, y debe respetar los términos de la licencia aceptada durante todo el ciclo de uso del software.</p>
+        </div>
+        <div style="background:var(--white); border:1px solid var(--border); padding:18px 20px;">
+          <div style="font-size:10px; letter-spacing:2px; text-transform:uppercase; color:var(--crimson); font-family:'Libre Baskerville',serif; margin-bottom:10px;">Nota</div>
+          <p style="font-size:14px; color:var(--mid); line-height:1.65;">Haz clic en cada paso para ver el detalle del procedimiento.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal-overlay" id="modal-sol">
+    <div class="modal-box">
+      <button class="modal-close" onclick="document.getElementById('modal-sol').classList.remove('open')">&times;</button>
+      <div class="modal-label">Detalle del paso</div>
+      <div class="modal-title" id="modal-sol-title"></div>
+      <div class="divider" style="margin:12px 0 18px;"></div>
+      <div class="modal-body" id="modal-sol-body"></div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span class="footer-left">Software Público Peruano</span>
+    <div class="nav-links"><a href="slide13.html">Anterior</a><a href="slide15.html">Siguiente</a></div>
+    <span class="slide-num">14 / 15</span>
+  </div>
+</div>
+<script>
+function showModal(id, title, body) {
+  document.getElementById('modal-sol-title').textContent = title;
+  document.getElementById('modal-sol-body').textContent = body;
+  document.getElementById(id).classList.add('open');
+}
+</script>
+<script src="tooltip.js"></script>
+</body>
+</html>

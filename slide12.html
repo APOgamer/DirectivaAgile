@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPP — Diapositiva 12</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="slide">
+  <div class="top-bar"></div>
+  <div class="header-band">
+    <span class="institution">Presidencia del Consejo de Ministros — PCM</span>
+    <span class="article-label">Artículo 10°</span>
+  </div>
+
+  <div class="content">
+    <div class="tag animate-child" style="animation-delay:.05s">Procedimientos</div>
+    <h2 class="animate-child" style="animation-delay:.1s">Artículo 10° — Impedimentos para compartir SPP</h2>
+    <div class="divider animate-child" style="animation-delay:.15s"></div>
+
+    <div class="two-col animate-child" style="animation-delay:.2s">
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <div class="imp-item"
+          data-tip-tag="Impedimento 01"
+          data-tip-title="Sin titularidad acreditada"
+          data-tip-body="Si la entidad no puede demostrar que el software le pertenece, no puede publicarlo. Esto ocurre cuando fue desarrollado por un proveedor externo sin cláusula de cesión de derechos, o cuando los derechos pertenecen a un tercero."
+          onclick="showModal('imp01','Sin titularidad acreditada','Si la entidad no puede acreditar que el software le pertenece, no puede publicarlo. Esto incluye software desarrollado por terceros sin cesión formal de derechos de propiedad intelectual a favor del Estado.')">
+          <span class="imp-num">01</span>
+          <span class="imp-text">No se cuenta con titularidad acreditada sobre el software.</span>
+        </div>
+        <div class="imp-item"
+          data-tip-tag="Impedimento 02"
+          data-tip-title="Uso exclusivo de software propietario"
+          data-tip-body="Si el software depende únicamente de componentes propietarios (bases de datos, frameworks, librerías con licencia restrictiva) sin alternativa libre, no puede ser compartido porque no se pueden garantizar las libertades de uso y modificación."
+          onclick="showModal('imp01','Uso exclusivo de software propietario','Si el software depende exclusivamente de componentes propietarios sin alternativa libre, no puede ser compartido en el portal, ya que no se pueden garantizar las libertades de uso y modificación.')">
+          <span class="imp-num">02</span>
+          <span class="imp-text">Usa exclusivamente software propietario sin componentes libres.</span>
+        </div>
+        <div class="imp-item"
+          data-tip-tag="Impedimento 03"
+          data-tip-title="Código ofuscado o inaccesible"
+          data-tip-body="El código ofuscado (transformado para ser ilegible) o inaccesible impide su revisión, auditoría y adaptación. Esto contradice directamente los principios de transparencia y apertura del SPP establecidos en el Art. 8°."
+          onclick="showModal('imp01','Código ofuscado','El código ofuscado impide su revisión, adaptación y auditoría independiente. Esto contradice los principios de transparencia y apertura del Software Público Peruano.')">
+          <span class="imp-num">03</span>
+          <span class="imp-text">El código fuente está ofuscado o no es legible.</span>
+        </div>
+        <div class="imp-item"
+          data-tip-tag="Impedimento 04"
+          data-tip-title="Información confidencial o restringida"
+          data-tip-body="Software que contiene datos personales de ciudadanos, información clasificada del Estado, secretos comerciales o cualquier información cuya divulgación esté restringida por ley no puede ser publicado en el portal."
+          onclick="showModal('imp01','Información confidencial','Software que contiene información clasificada, datos personales sensibles o secretos de Estado no puede ser publicado en el portal, ya que su divulgación podría comprometer la seguridad o la privacidad.')">
+          <span class="imp-num">04</span>
+          <span class="imp-text">Contiene información confidencial o clasificada del Estado.</span>
+        </div>
+      </div>
+      <div>
+        <div class="highlight-box">
+          <h3>Evaluación previa obligatoria</h3>
+          <p>Antes de iniciar el proceso de publicación, la entidad debe verificar que ninguno de estos impedimentos aplica. La Secretaría de Gobierno Digital puede rechazar solicitudes que no cumplan con estos criterios.</p>
+        </div>
+        <p style="font-size:12.5px; color:#aaa; margin-top:16px; line-height:1.6;">Haz clic en cada impedimento para ver el detalle y las implicancias legales.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal-overlay" id="imp01">
+    <div class="modal-box">
+      <button class="modal-close" onclick="document.getElementById('imp01').classList.remove('open')">&times;</button>
+      <div class="modal-label">Impedimento</div>
+      <div class="modal-title" id="imp01-title"></div>
+      <div class="divider" style="margin:12px 0 18px;"></div>
+      <div class="modal-body" id="imp01-body"></div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span class="footer-left">Software Público Peruano</span>
+    <div class="nav-links"><a href="slide11.html">Anterior</a><a href="slide13.html">Siguiente</a></div>
+    <span class="slide-num">12 / 15</span>
+  </div>
+</div>
+<script>
+function showModal(id, title, body) {
+  document.getElementById('imp01-title').textContent = title;
+  document.getElementById('imp01-body').textContent = body;
+  document.getElementById(id).classList.add('open');
+}
+</script>
+<script src="tooltip.js"></script>
+</body>
+</html>

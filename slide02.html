@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPP — Diapositiva 2</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .index-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; }
+    .h-row { cursor: pointer; }
+    .h-row:hover .art-num { color: var(--accent); }
+    .h-row a { text-decoration: none; color: inherit; display: flex; align-items: baseline; gap: 12px; width: 100%; }
+    .section-label { font-size: 9px; letter-spacing: 2px; text-transform: uppercase; color: #bbb; font-family: 'Libre Baskerville', serif; margin-bottom: 6px; margin-top: 14px; }
+  </style>
+</head>
+<body>
+<div class="slide">
+  <div class="top-bar"></div>
+  <div class="header-band">
+    <span class="institution">Presidencia del Consejo de Ministros — PCM</span>
+    <span class="article-label">Índice General</span>
+  </div>
+
+  <div class="content" style="padding-top:32px; padding-bottom:24px; justify-content: flex-start;">
+    <div class="tag animate-child" style="animation-delay:.05s">Contenido</div>
+    <h2 class="animate-child" style="animation-delay:.1s">Estructura de la Directiva</h2>
+    <p style="font-size:13px; color:#aaa; margin-top:4px; margin-bottom:20px;" class="animate-child" style="animation-delay:.15s">
+      15 diapositivas &nbsp;·&nbsp; 13 artículos &nbsp;·&nbsp; Directiva N° 001-2019-PCM/SEGDI
+    </p>
+
+    <div class="index-grid animate-child" style="animation-delay:.2s">
+      <!-- Col izquierda -->
+      <div>
+        <div class="section-label">Fundamentos</div>
+        <div class="h-row" data-tip-tag="Art. 1°" data-tip-title="Objeto" data-tip-body="Establece los lineamientos, procedimientos y requisitos para compartir y usar software entre entidades del Estado a través del PSPP."><a href="slide03.html"><span class="art-num">Art. 1</span><span class="h-text">Objeto</span></a></div>
+        <div class="h-row" data-tip-tag="Art. 2°" data-tip-title="Finalidad" data-tip-body="Optimizar recursos del Estado promoviendo reutilización de software, reducción de costos y transformación digital."><a href="slide04.html"><span class="art-num">Art. 2</span><span class="h-text">Finalidad</span></a></div>
+        <div class="h-row" data-tip-tag="Art. 3°" data-tip-title="Base Legal" data-tip-body="9 normas que sustentan la directiva: desde la Ley N° 29158 hasta el D.S. N° 004-2019-JUS, incluyendo el D. Leg. N° 1412 (Gobierno Digital)."><a href="slide05.html"><span class="art-num">Art. 3</span><span class="h-text">Base Legal</span></a></div>
+        <div class="h-row" data-tip-tag="Art. 4°" data-tip-title="Alcance" data-tip-body="Aplica a todas las entidades de la Administración Pública: Gobierno Nacional, Gobiernos Regionales, Locales, desarrolladores internos y proveedores externos."><a href="slide06.html"><span class="art-num">Art. 4</span><span class="h-text">Alcance</span></a></div>
+        <div class="h-row" data-tip-tag="Art. 5°" data-tip-title="Definiciones" data-tip-body="7 definiciones clave: Gobierno Digital, Software, Software libre, Software propietario, Asistencia técnica, Mantenimiento y Metadatos."><a href="slide07.html"><span class="art-num">Art. 5</span><span class="h-text">Definiciones</span></a></div>
+        <div class="section-label" style="margin-top:18px;">Gestión</div>
+        <div class="h-row" data-tip-tag="Art. 6°" data-tip-title="Modelo SPP" data-tip-body="Define 10 componentes del ecosistema: Portal, Catálogo, SPP, Entidad titular, Usuario, Procesos, Plataforma de código, Plataforma de documentación, Comunidades y Redes multinacionales."><a href="slide08.html"><span class="art-num">Art. 6</span><span class="h-text">Modelo de Software Público Peruano</span></a></div>
+        <div class="h-row" data-tip-tag="Art. 7°" data-tip-title="Portal PSPP" data-tip-body="Plataforma oficial con 4 servicios: catálogo de software, formularios de registro y solicitud, registro de responsables y servicios adicionales. Administrada por la SEGDI."><a href="slide09.html"><span class="art-num">Art. 7</span><span class="h-text">Portal de Software Público Peruano</span></a></div>      </div>
+      <!-- Col derecha -->
+      <div>
+        <div class="section-label">Características y responsabilidades</div>
+        <div class="h-row" data-tip-tag="Art. 8°" data-tip-title="Características del SPP" data-tip-body="4 características: titularidad pública, código abierto, reutilizable y documentado. Documentación obligatoria: diccionario de datos, manual de usuario, doc. técnica y manual de instalación."><a href="slide10.html"><span class="art-num">Art. 8</span><span class="h-text">Características del SPP</span></a></div>
+        <div class="h-row" data-tip-tag="Art. 9°" data-tip-title="Responsabilidades" data-tip-body="4 actores con responsabilidades definidas: SEGDI, Entidad titular, Usuario del SPP y Funcionario responsable. Cada uno con obligaciones específicas en el ciclo de vida del software."><a href="slide11.html"><span class="art-num">Art. 9</span><span class="h-text">Responsabilidades</span></a></div>
+        <div class="section-label" style="margin-top:18px;">Procedimientos</div>
+        <div class="h-row" data-tip-tag="Art. 10°" data-tip-title="Impedimentos" data-tip-body="4 impedimentos: sin titularidad, uso exclusivo de software propietario, código ofuscado e información confidencial. Si aplica alguno, el software no puede publicarse."><a href="slide12.html"><span class="art-num">Art. 10</span><span class="h-text">Impedimentos para compartir SPP</span></a></div>
+        <div class="h-row" data-tip-tag="Art. 11°" data-tip-title="Requisitos técnicos y legales" data-tip-body="Técnicos: versión estable, código fuente completo, documentación y seguridad. Legales: licencia libre, libertades garantizadas, titularidad acreditada y sin cargas contractuales."><a href="slide13.html"><span class="art-num">Art. 11</span><span class="h-text">Requisitos técnicos y legales</span></a></div>
+        <div class="h-row" data-tip-tag="Art. 12°" data-tip-title="Solicitar un SPP" data-tip-body="4 pasos: registro en el portal, búsqueda en catálogo, solicitud justificada y entrega de accesos. La entidad asume los costos de implementación."><a href="slide14.html"><span class="art-num">Art. 12</span><span class="h-text">Procedimiento para solicitar un SPP</span></a></div>
+        <div class="h-row" data-tip-tag="Art. 13°" data-tip-title="Compartir un SPP" data-tip-body="5 pasos: identificar software, validar requisitos, registrar en portal, evaluación SEGDI (10 días hábiles) y publicación o subsanación (20 días)."><a href="slide15.html"><span class="art-num">Art. 13</span><span class="h-text">Procedimiento para compartir un SPP</span></a></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span class="footer-left">Software Público Peruano</span>
+    <div class="nav-links"><a href="index.html">Anterior</a><a href="slide03.html">Siguiente</a></div>
+    <span class="slide-num">02 / 15</span>
+  </div>
+</div>
+<script src="tooltip.js"></script>
+</body>
+</html>

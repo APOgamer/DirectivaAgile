@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPP — Diapositiva 7</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .def-item {
+      cursor: pointer;
+      transition: background .18s;
+      padding: 13px 10px;
+    }
+    .def-item:hover { background: rgba(165,28,48,.05); }
+    .def-item:hover .def-term { color: var(--accent); }
+    .def-badge {
+      display: inline-block; font-size: 9px; letter-spacing: 1.5px;
+      text-transform: uppercase; background: rgba(165,28,48,.08);
+      color: var(--crimson); padding: 2px 7px;
+      font-family: 'Libre Baskerville', serif; margin-left: 8px;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body>
+<div class="slide">
+  <div class="top-bar"></div>
+  <div class="header-band">
+    <span class="institution">Presidencia del Consejo de Ministros — PCM</span>
+    <span class="article-label">Artículo 5°</span>
+  </div>
+
+  <div class="content" style="padding-top:32px; justify-content:flex-start;">
+    <div class="tag animate-child" style="animation-delay:.05s">Fundamentos</div>
+    <h2 class="animate-child" style="animation-delay:.1s">Artículo 5° — Definiciones</h2>
+    <div class="divider animate-child" style="animation-delay:.15s"></div>
+
+    <div class="two-col animate-child" style="animation-delay:.2s; gap:32px;">
+      <div class="def-list">
+
+        <div class="def-item"
+          data-tip-tag="Art. 5.1"
+          data-tip-title="Gobierno Digital"
+          data-tip-body="Uso estratégico de tecnologías y datos para generar valor público, garantizando derechos digitales de los ciudadanos. Implica transformar los servicios del Estado mediante plataformas digitales interoperables.">
+          <span class="def-term">Gobierno Digital <span class="def-badge">5.1</span></span>
+          <div class="def-desc">Uso estratégico de tecnologías y datos para generar valor público, garantizando derechos digitales.</div>
+        </div>
+
+        <div class="def-item"
+          data-tip-tag="Art. 5.2"
+          data-tip-title="Software"
+          data-tip-body="Conjunto de instrucciones que permiten ejecutar tareas en una computadora, incluyendo el código fuente, los binarios ejecutables y la documentación técnica asociada.">
+          <span class="def-term">Software <span class="def-badge">5.2</span></span>
+          <div class="def-desc">Conjunto de instrucciones que permiten ejecutar tareas en una computadora, incluyendo documentación.</div>
+        </div>
+
+        <div class="def-item"
+          data-tip-tag="Art. 5.3"
+          data-tip-title="Software libre"
+          data-tip-body="Software cuya licencia garantiza cuatro libertades: (1) uso sin restricciones, (2) acceso al código fuente, (3) modificación del código, (4) redistribución de copias originales o modificadas. Es el tipo de licencia requerida para publicar en el PSPP.">
+          <span class="def-term">Software libre <span class="def-badge">5.3</span></span>
+          <div class="def-desc">Permite uso sin restricciones, acceso al código fuente, modificación y redistribución.</div>
+        </div>
+
+        <div class="def-item"
+          data-tip-tag="Art. 5.4"
+          data-tip-title="Software propietario"
+          data-tip-body="Software cuya licencia restringe el acceso al código fuente, la modificación y/o la distribución. No puede ser publicado en el PSPP si el software depende exclusivamente de componentes propietarios.">
+          <span class="def-term">Software propietario <span class="def-badge">5.4</span></span>
+          <div class="def-desc">Restringe acceso al código fuente, modificación y distribución. Incompatible con el modelo SPP.</div>
+        </div>
+
+      </div>
+      <div class="def-list">
+
+        <div class="def-item"
+          data-tip-tag="Art. 5.5"
+          data-tip-title="Asistencia técnica"
+          data-tip-body="Servicio de soporte prestado por la entidad titular o un tercero para garantizar el correcto funcionamiento del software. Incluye resolución de incidencias, consultas técnicas y orientación en la implementación.">
+          <span class="def-term">Asistencia técnica <span class="def-badge">5.5</span></span>
+          <div class="def-desc">Soporte para el correcto funcionamiento del software, incluyendo resolución de incidencias.</div>
+        </div>
+
+        <div class="def-item"
+          data-tip-tag="Art. 5.6"
+          data-tip-title="Mantenimiento"
+          data-tip-body="Modificaciones realizadas al software después de su entrega para corregir errores (mantenimiento correctivo), mejorar funcionalidades (mantenimiento perfectivo) o adaptarlo a nuevos entornos (mantenimiento adaptativo).">
+          <span class="def-term">Mantenimiento <span class="def-badge">5.6</span></span>
+          <div class="def-desc">Modificaciones para corregir errores, mejorar funcionalidades o adaptar el software a nuevos entornos.</div>
+        </div>
+
+        <div class="def-item"
+          data-tip-tag="Art. 5.7"
+          data-tip-title="Metadatos"
+          data-tip-body="Información que describe un conjunto de datos para facilitar su gestión, búsqueda e interoperabilidad. En el contexto del PSPP, los metadatos describen cada software publicado: nombre, versión, entidad titular, licencia, fecha de publicación, etc.">
+          <span class="def-term">Metadatos <span class="def-badge">5.7</span></span>
+          <div class="def-desc">Información descriptiva de datos que facilita su gestión, búsqueda e interoperabilidad en el PSPP.</div>
+        </div>
+
+        <div style="background:var(--white); border:1px solid var(--border); border-left:4px solid var(--accent); padding:16px 18px; margin-top:4px;">
+          <div style="font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--accent);font-family:'Libre Baskerville',serif;margin-bottom:8px;">Nota</div>
+          <p style="font-size:13.5px; line-height:1.65;">Pasa el cursor sobre cada término para ver la definición completa con su número de artículo.</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span class="footer-left">Software Público Peruano</span>
+    <div class="nav-links"><a href="slide06.html">Anterior</a><a href="slide08.html">Siguiente</a></div>
+    <span class="slide-num">07 / 15</span>
+  </div>
+</div>
+<script src="tooltip.js"></script>
+</body>
+</html>

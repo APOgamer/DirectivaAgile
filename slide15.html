@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPP — Diapositiva 15</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .step-list li { cursor: pointer; transition: background .15s; padding: 10px 8px; }
+    .step-list li:hover { background: rgba(165,28,48,.04); }
+    .step-list li:hover .step-num { background: var(--accent); }
+    .timeline-note {
+      display: flex; align-items: center; gap: 12px;
+      background: var(--white); border: 1px solid var(--border);
+      border-left: 4px solid var(--accent); padding: 14px 18px; margin-top: 16px;
+    }
+    .timeline-days { font-family: 'Libre Baskerville', serif; font-size: 28px; font-weight: 700; color: var(--accent); flex-shrink: 0; }
+    .timeline-text { font-size: 14px; color: var(--mid); line-height: 1.55; }
+  </style>
+</head>
+<body>
+<div class="slide">
+  <div class="top-bar"></div>
+  <div class="header-band">
+    <span class="institution">Presidencia del Consejo de Ministros — PCM</span>
+    <span class="article-label">Artículo 13°</span>
+  </div>
+
+  <div class="content">
+    <div class="tag animate-child" style="animation-delay:.05s">Procedimientos</div>
+    <h2 class="animate-child" style="animation-delay:.1s">Artículo 13° — Procedimiento para compartir un SPP</h2>
+    <div class="divider animate-child" style="animation-delay:.15s"></div>
+
+    <div class="two-col animate-child" style="animation-delay:.2s">
+      <div>
+        <p style="margin-bottom:22px; font-size:15px;">Pasos que debe seguir una entidad para publicar su software en el Portal SPP:</p>
+        <ol class="step-list">
+          <li
+            data-tip-tag="Paso 1"
+            data-tip-title="Identificar el software"
+            data-tip-body="La entidad identifica software susceptible de ser compartido. Debe verificar que cumple los requisitos del Art. 11° y que no incurre en ninguno de los 4 impedimentos del Art. 10°."
+            onclick="showModal('modal-comp','Paso 1 — Identificar software','La entidad identifica el software susceptible de ser compartido y verifica que cumple los requisitos técnicos y legales del artículo 11, y que no incurre en ninguno de los impedimentos del artículo 10.')">
+            <span class="step-num">1</span>
+            <span>Identificar el software y validar requisitos técnicos y legales.</span>
+          </li>
+          <li
+            data-tip-tag="Paso 2"
+            data-tip-title="Validación técnica y legal"
+            data-tip-body="El funcionario responsable valida que el software tiene versión estable, código fuente completo, los 4 documentos obligatorios, licencia libre definida y titularidad acreditada. Sin esto no puede continuar."
+            onclick="showModal('modal-comp','Paso 2 — Registrar solicitud','Completar el formulario oficial de registro en el Portal SPP con todos los metadatos requeridos: nombre, descripción, versión, entidad titular, licencia y datos del funcionario responsable.')">
+            <span class="step-num">2</span>
+            <span>Registrar la solicitud de publicación en el portal.</span>
+          </li>
+          <li
+            data-tip-tag="Paso 3"
+            data-tip-title="Subir código y documentación"
+            data-tip-body="Subir al portal: código fuente completo, documentación técnica, manual de usuario, manual de instalación y diccionario de datos. Todos son obligatorios. Opcionalmente: arquitectura, casos de uso y pruebas funcionales."
+            onclick="showModal('modal-comp','Paso 3 — Subir código y documentación','Subir al portal el código fuente completo, la documentación técnica, el manual de usuario, el manual de instalación y el diccionario de datos. Todos los documentos son obligatorios.')">
+            <span class="step-num">3</span>
+            <span>Subir código fuente y documentación completa.</span>
+          </li>
+          <li
+            data-tip-tag="Paso 4 — Plazo legal"
+            data-tip-title="Evaluación: 10 días hábiles"
+            data-tip-body="La SEGDI tiene exactamente 10 días hábiles para revisar la solicitud. Puede: (a) aprobarla y publicar el software, (b) rechazarla con justificación, o (c) solicitar subsanaciones con un plazo de 20 días para la entidad."
+            onclick="showModal('modal-comp','Paso 4 — Evaluación (10 días hábiles)','La Secretaría de Gobierno Digital tiene un plazo de 10 días hábiles para revisar la solicitud. Puede aprobarla, rechazarla o solicitar subsanaciones. La entidad debe atender las observaciones en el plazo indicado.')">
+            <span class="step-num">4</span>
+            <span>Evaluación por la Secretaría de Gobierno Digital.</span>
+          </li>
+          <li
+            data-tip-tag="Paso 5"
+            data-tip-title="Publicación o subsanación (20 días)"
+            data-tip-body="Si es aprobado: el software queda disponible en el catálogo público para todas las entidades del Estado. Si hay observaciones: la entidad tiene 20 días para subsanarlas y reiniciar la evaluación."
+            onclick="showModal('modal-comp','Paso 5 — Publicación o subsanación','Si la evaluación es favorable, el software queda publicado en el catálogo público del portal y disponible para todas las entidades. Si hay observaciones, la entidad debe subsanarlas y reiniciar la evaluación.')">
+            <span class="step-num">5</span>
+            <span>Publicación en el catálogo o subsanación (20 días).</span>
+          </li>
+        </ol>
+      </div>
+      <div>
+        <div class="timeline-note"
+          data-tip-tag="Plazo legal — Art. 13°"
+          data-tip-title="10 días hábiles"
+          data-tip-body="Plazo máximo que tiene la SEGDI para evaluar cada solicitud de publicación. Vencido el plazo sin respuesta, la entidad puede requerir pronunciamiento formal.">
+          <span class="timeline-days">10</span>
+          <span class="timeline-text">días hábiles tiene la SEGDI para evaluar y resolver cada solicitud de publicación.</span>
+        </div>
+        <div class="timeline-note" style="margin-top:10px; border-left-color: var(--crimson);"
+          data-tip-tag="Plazo legal — Art. 13°"
+          data-tip-title="20 días para subsanación"
+          data-tip-body="Si la SEGDI solicita correcciones, la entidad tiene 20 días para subsanar las observaciones y volver a presentar la solicitud. Si no subsana en plazo, la solicitud se archiva.">
+          <span class="timeline-days" style="color:var(--crimson)">20</span>
+          <span class="timeline-text">días tiene la entidad para subsanar observaciones antes de que la solicitud sea archivada.</span>
+        </div>
+        <div class="highlight-box" style="margin-top:14px;">
+          <h3>Resultado final</h3>
+          <p>El software aprobado se incorpora al catálogo público del Portal SPP, disponible para reutilización por cualquier entidad del Estado peruano.</p>
+        </div>
+        <p style="font-size:12px; color:#aaa; margin-top:14px; line-height:1.6;">Haz clic en cada paso para ver el detalle del procedimiento.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal-overlay" id="modal-comp">
+    <div class="modal-box">
+      <button class="modal-close" onclick="document.getElementById('modal-comp').classList.remove('open')">&times;</button>
+      <div class="modal-label">Detalle del paso</div>
+      <div class="modal-title" id="modal-comp-title"></div>
+      <div class="divider" style="margin:12px 0 18px;"></div>
+      <div class="modal-body" id="modal-comp-body"></div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span class="footer-left">Software Público Peruano</span>
+    <div class="nav-links"><a href="slide14.html">Anterior</a><a href="slide01.html">Inicio</a></div>
+    <span class="slide-num">15 / 15</span>
+  </div>
+</div>
+<script>
+function showModal(id, title, body) {
+  document.getElementById('modal-comp-title').textContent = title;
+  document.getElementById('modal-comp-body').textContent = body;
+  document.getElementById(id).classList.add('open');
+}
+</script>
+<script src="tooltip.js"></script>
+</body>
+</html>

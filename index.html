@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPP — Diapositiva 1</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .cover-bg {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 320px;
+      height: 100%;
+      background: repeating-linear-gradient(-55deg, transparent, transparent 18px, rgba(165, 28, 48, 0.035) 18px, rgba(165, 28, 48, 0.035) 19px);
+      pointer-events: none;
+    }
+
+    .cover-content {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 52px 64px 36px;
+    }
+
+    .siglas-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 32px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="slide">
+    <div class="top-bar"></div>
+    <div class="header-band">
+      <span class="institution">Presidencia del Consejo de Ministros — PCM</span>
+      <span class="article-label">Directiva N° 001-2019-PCM/SEGDI</span>
+    </div>
+    <div class="cover-bg"></div>
+
+    <div class="cover-content">
+      <div class="cover-eyebrow animate-child" style="animation-delay:.1s">Directiva Institucional — Versión 1.0 — Marzo
+        2019</div>
+      <div class="cover-title animate-child" style="animation-delay:.2s">Directiva para compartir<br>y usar Software
+        Público<br>Peruano</div>
+      <div class="cover-subtitle animate-child" style="animation-delay:.3s">Normas, lineamientos y procedimientos para
+        la gestión,<br>compartición y reutilización de software entre entidades del Estado</div>
+      <div class="divider animate-child" style="animation-delay:.35s"></div>
+      <div class="cover-meta animate-child" style="animation-delay:.4s">
+        <div class="cover-meta-item">
+          <span class="cover-meta-label">Institución</span>
+          <span class="cover-meta-value">Secretaría de Gobierno Digital</span>
+        </div>
+        <div class="cover-meta-item">
+          <span class="cover-meta-label">Organismo</span>
+          <span class="cover-meta-value">PCM</span>
+        </div>
+        <div class="cover-meta-item">
+          <span class="cover-meta-label">Resolución</span>
+          <span class="cover-meta-value">N° 001-2019-PCM/SEGDI</span>
+        </div>
+        <div class="cover-meta-item">
+          <span class="cover-meta-label">Vigencia</span>
+          <span class="cover-meta-value">Desde marzo 2019</span>
+        </div>
+      </div>
+
+      <!-- Siglas interactivas con tooltip -->
+      <div class="siglas-row animate-child" style="animation-delay:.5s">
+        <div class="sigla-badge"
+          data-tip-tag="Sigla"
+          data-tip-title="PSPP"
+          data-tip-body="Portal de Software Público Peruano. Plataforma oficial administrada por la SEGDI donde las entidades publican, descargan y colaboran en software público del Estado.">
+          <span class="sigla">PSPP</span><span class="sigla-full">Portal SPP</span>
+        </div>
+        <div class="sigla-badge"
+          data-tip-tag="Sigla"
+          data-tip-title="SPP"
+          data-tip-body="Software Público Peruano. Software desarrollado con fondos públicos o adquirido por el Estado, liberado bajo licencia libre o abierta para su reutilización entre entidades.">
+          <span class="sigla">SPP</span><span class="sigla-full">Software Público</span>
+        </div>
+        <div class="sigla-badge"
+          data-tip-tag="Sigla"
+          data-tip-title="SEGDI"
+          data-tip-body="Secretaría de Gobierno Digital. Órgano de la PCM responsable de administrar el PSPP, validar publicaciones, promover comunidades y brindar soporte técnico a las entidades.">
+          <span class="sigla">SEGDI</span><span class="sigla-full">Sec. Gobierno Digital</span>
+        </div>
+        <div class="sigla-badge"
+          data-tip-tag="Sigla"
+          data-tip-title="INDECOPI"
+          data-tip-body="Instituto Nacional de Defensa de la Competencia y de Protección de la Propiedad Intelectual. Entidad relevante para la acreditación de titularidad y licencias del software publicado.">
+          <span class="sigla">INDECOPI</span><span class="sigla-full">Propiedad Intelectual</span>
+        </div>
+        <div class="sigla-badge"
+          data-tip-tag="Sigla"
+          data-tip-title="TI"
+          data-tip-body="Tecnologías de la Información. Conjunto de herramientas, sistemas y plataformas digitales utilizadas por las entidades públicas para gestionar información y prestar servicios al ciudadano.">
+          <span class="sigla">TI</span><span class="sigla-full">Tecnologías de Información</span>
+        </div>
+        <div class="sigla-badge"
+          data-tip-tag="Sigla"
+          data-tip-title="PCM"
+          data-tip-body="Presidencia del Consejo de Ministros. Organismo del Poder Ejecutivo que coordina las políticas nacionales, incluyendo la política de Gobierno Digital y la emisión de directivas como la N° 001-2019-PCM/SEGDI.">
+          <span class="sigla">PCM</span><span class="sigla-full">Presidencia del Consejo</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <span class="footer-left">Software Público Peruano</span>
+      <div class="nav-links"><a href="slide02.html">Siguiente</a></div>
+      <span class="slide-num">01 / 15</span>
+    </div>
+  </div>
+<script src="tooltip.js"></script>
+<script src="tooltip.js"></script>
+</body>
+
+</html>

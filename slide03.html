@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPP — Diapositiva 3</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="slide">
+  <div class="top-bar"></div>
+  <div class="header-band">
+    <span class="institution">Presidencia del Consejo de Ministros — PCM</span>
+    <span class="article-label">Artículo 1°</span>
+  </div>
+
+  <div class="content">
+    <div class="tag animate-child" style="animation-delay:.05s">Fundamentos</div>
+    <h2 class="animate-child" style="animation-delay:.1s">Artículo 1° — Objeto</h2>
+    <div class="divider animate-child" style="animation-delay:.15s"></div>
+
+    <div class="two-col animate-child" style="animation-delay:.2s">
+      <div>
+        <!-- Expand cards interactivos -->
+        <div class="expand-card" onclick="toggle(this)">
+          <div class="card-header">
+            <span class="card-title">Lineamientos y procedimientos</span>
+            <span class="card-icon">+</span>
+          </div>
+          <div class="card-body">Establece los lineamientos, procedimientos y requisitos que deben seguir las entidades del Estado para compartir y usar software a través del Portal de Software Público Peruano (PSPP).</div>
+        </div>
+        <div class="expand-card" onclick="toggle(this)" style="margin-top:12px;">
+          <div class="card-header">
+            <span class="card-title">Identificación y registro</span>
+            <span class="card-icon">+</span>
+          </div>
+          <div class="card-body">Regula cómo las entidades de la administración pública identifican, registran y comparten software, asegurando trazabilidad y cumplimiento normativo en cada etapa.</div>
+        </div>
+        <div class="expand-card" onclick="toggle(this)" style="margin-top:12px;">
+          <div class="card-header">
+            <span class="card-title">Estandarización del proceso</span>
+            <span class="card-icon">+</span>
+          </div>
+          <div class="card-body">Estandariza el proceso de publicación de software en el Portal SPP, garantizando que todas las entidades sigan los mismos criterios de calidad y documentación.</div>
+        </div>
+      </div>
+      <div>
+        <div class="highlight-box">
+          <h3>Propósito central</h3>
+          <p>La directiva constituye el marco normativo que ordena el ciclo de vida del software público, desde su identificación hasta su puesta a disposición de otras entidades del Estado peruano.</p>
+        </div>
+        <button class="info-trigger" onclick="document.getElementById('modal-obj').classList.add('open')">
+          Ver contexto normativo
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal-overlay" id="modal-obj">
+    <div class="modal-box">
+      <button class="modal-close" onclick="document.getElementById('modal-obj').classList.remove('open')">&times;</button>
+      <div class="modal-label">Contexto normativo</div>
+      <div class="modal-title">Alcance del Artículo 1°</div>
+      <div class="divider" style="margin:12px 0 18px;"></div>
+      <div class="modal-body">
+        <p>El objeto de la directiva se enmarca en la política de Gobierno Digital del Estado peruano, establecida mediante el Decreto Legislativo N° 1412. Su aplicación es obligatoria para todas las entidades comprendidas en el artículo 4°.</p>
+        <ul>
+          <li>Aplica a software desarrollado internamente por la entidad.</li>
+          <li>Aplica a software adquirido con fondos públicos.</li>
+          <li>El PSPP es el único canal oficial de publicación y distribución.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span class="footer-left">Software Público Peruano</span>
+    <div class="nav-links"><a href="slide02.html">Anterior</a><a href="slide04.html">Siguiente</a></div>
+    <span class="slide-num">03 / 15</span>
+  </div>
+</div>
+<script>
+function toggle(el) {
+  el.classList.toggle('active');
+}
+</script>
+<script src="tooltip.js"></script>
+</body>
+</html>

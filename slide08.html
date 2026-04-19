@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPP — Diapositiva 8</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .model-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;
+      margin-top: 8px;
+    }
+    .model-node {
+      background: var(--white); border: 1px solid var(--border);
+      padding: 16px 16px; cursor: pointer;
+      transition: box-shadow .2s, transform .2s, border-color .2s;
+      text-align: center;
+    }
+    .model-node:hover { box-shadow: 0 4px 20px rgba(165,28,48,.1); transform: translateY(-2px); border-color: var(--crimson); }
+    .model-node.featured { border-top: 3px solid var(--crimson); }
+    .node-num { font-family: 'Libre Baskerville', serif; font-size: 11px; color: var(--crimson); letter-spacing: 1px; text-transform: uppercase; margin-bottom: 6px; }
+    .node-title { font-family: 'Libre Baskerville', serif; font-size: 14px; font-weight: 700; color: var(--dark); }
+    .node-detail {
+      font-size: 12.5px; color: var(--mid); line-height: 1.5;
+      max-height: 0; overflow: hidden; opacity: 0;
+      transition: max-height .35s var(--ease), opacity .3s, margin .3s;
+    }
+    .model-node:hover .node-detail { max-height: 80px; opacity: 1; margin-top: 8px; }
+  </style>
+</head>
+<body>
+<div class="slide">
+  <div class="top-bar"></div>
+  <div class="header-band">
+    <span class="institution">Presidencia del Consejo de Ministros — PCM</span>
+    <span class="article-label">Artículo 6°</span>
+  </div>
+
+  <div class="content" style="padding-top:36px;">
+    <div class="tag animate-child" style="animation-delay:.05s">Gestión</div>
+    <h2 class="animate-child" style="animation-delay:.1s">Artículo 6° — Modelo de Software Público Peruano</h2>
+    <div class="divider animate-child" style="animation-delay:.15s"></div>
+    <p class="animate-child" style="animation-delay:.18s; margin-bottom:18px;">El modelo define los componentes del ecosistema SPP. Pasa el cursor sobre cada componente para ver su descripción.</p>
+
+    <div class="model-grid animate-child" style="animation-delay:.22s">
+      <div class="model-node featured"
+        data-tip-tag="Componente 01"
+        data-tip-title="Portal de Software Público Peruano"
+        data-tip-body="Plataforma oficial de acceso y distribución del SPP. Administrada por la SEGDI, centraliza el catálogo, los formularios de registro, los repositorios de código y la documentación técnica.">
+        <div class="node-num">01</div>
+        <div class="node-title">Portal SPP</div>
+        <div class="node-detail">Plataforma oficial de publicación, catálogo y distribución del software público.</div>
+      </div>
+      <div class="model-node featured"
+        data-tip-tag="Componente 02"
+        data-tip-title="Catálogo de Software Público"
+        data-tip-body="Sistema de búsqueda, evaluación y clasificación del software disponible. Permite filtrar por categoría, entidad titular, funcionalidad y licencia para encontrar la solución más adecuada.">
+        <div class="node-num">02</div>
+        <div class="node-title">Catálogo de software</div>
+        <div class="node-detail">Sistema de búsqueda, evaluación y clasificación de software disponible.</div>
+      </div>
+      <div class="model-node featured"
+        data-tip-tag="Componente 03"
+        data-tip-title="Software Público Peruano (SPP)"
+        data-tip-body="Software desarrollado con fondos públicos y liberado con licencia abierta. Debe cumplir los requisitos del Art. 11°: versión estable, código fuente completo, documentación obligatoria y licencia libre.">
+        <div class="node-num">03</div>
+        <div class="node-title">Software Público Peruano</div>
+        <div class="node-detail">Software desarrollado con fondos públicos y liberado con licencia abierta.</div>
+      </div>
+      <div class="model-node"
+        data-tip-tag="Componente 04"
+        data-tip-title="Entidad titular"
+        data-tip-body="Entidad de la administración pública dueña de los derechos del software. Es responsable de su calidad, documentación, seguridad y de designar un funcionario responsable ante la SEGDI.">
+        <div class="node-num">04</div>
+        <div class="node-title">Entidad titular</div>
+        <div class="node-detail">Dueña de los derechos del software, responsable de calidad y documentación.</div>
+      </div>
+      <div class="model-node"
+        data-tip-tag="Componente 05"
+        data-tip-title="Usuario del SPP"
+        data-tip-body="Entidad o persona que utiliza o adapta el software publicado. Asume los costos de implementación, respeta la licencia y gestiona el mantenimiento en su propio entorno institucional.">
+        <div class="node-num">05</div>
+        <div class="node-title">Usuario del SPP</div>
+        <div class="node-detail">Entidad que solicita, descarga y adapta el software a su contexto institucional.</div>
+      </div>
+      <div class="model-node"
+        data-tip-tag="Componente 06"
+        data-tip-title="Procesos del SPP"
+        data-tip-body="Procedimientos formales para el uso, acceso y publicación del software: identificación, validación técnica y legal, registro en el portal, evaluación por la SEGDI (10 días hábiles) y publicación o subsanación.">
+        <div class="node-num">06</div>
+        <div class="node-title">Procesos</div>
+        <div class="node-detail">Procedimientos para uso, acceso y publicación. Evaluación en 10 días hábiles.</div>
+      </div>
+      <div class="model-node"
+        data-tip-tag="Componente 07"
+        data-tip-title="Plataforma de código"
+        data-tip-body="Repositorios para control de versiones y colaboración en el código fuente. Permite a las entidades acceder al código, reportar errores, proponer mejoras y gestionar versiones del software publicado.">
+        <div class="node-num">07</div>
+        <div class="node-title">Plataforma de código</div>
+        <div class="node-detail">Repositorios de control de versiones y colaboración en código fuente.</div>
+      </div>
+      <div class="model-node"
+        data-tip-tag="Componente 08 — Nuevo en .md"
+        data-tip-title="Plataforma de documentación"
+        data-tip-body="Repositorios de documentación técnica del software publicado. Centraliza manuales de usuario, documentación técnica, manuales de instalación, diccionarios de datos y documentación opcional (arquitectura, casos de uso, pruebas).">
+        <div class="node-num">08</div>
+        <div class="node-title">Plataforma de documentación</div>
+        <div class="node-detail">Repositorios de documentación técnica: manuales, arquitectura, casos de uso.</div>
+      </div>
+      <div class="model-node"
+        data-tip-tag="Componente 09"
+        data-tip-title="Comunidades de software público"
+        data-tip-body="Grupos de usuarios y desarrolladores que mantienen y mejoran el software publicado. La SEGDI promueve estas comunidades para fomentar la colaboración y el mantenimiento sostenible del SPP.">
+        <div class="node-num">09</div>
+        <div class="node-title">Comunidades</div>
+        <div class="node-detail">Grupos que mantienen y mejoran el software. Promovidas por la SEGDI.</div>
+      </div>
+      <div class="model-node" style="grid-column: 1 / -1; text-align:left; display:flex; gap:16px; align-items:center;"
+        data-tip-tag="Componente 10"
+        data-tip-title="Redes multinacionales"
+        data-tip-body="Cooperación internacional en software público con otros países de la región. Permite al Perú compartir y recibir software de otros Estados, ampliando el catálogo disponible y fortaleciendo la agenda de gobierno digital regional.">
+        <div>
+          <div class="node-num">10</div>
+          <div class="node-title">Redes multinacionales</div>
+        </div>
+        <div class="node-detail" style="max-height:none; opacity:1; margin:0; font-size:13px; color:var(--mid);">Cooperación internacional para el intercambio de software público entre países de la región.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span class="footer-left">Software Público Peruano</span>
+    <div class="nav-links"><a href="slide07.html">Anterior</a><a href="slide09.html">Siguiente</a></div>
+    <span class="slide-num">08 / 15</span>
+  </div>
+</div>
+<script src="tooltip.js"></script>
+</body>
+</html>

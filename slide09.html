@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPP — Diapositiva 9</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .service-list { display: flex; flex-direction: column; gap: 10px; }
+    .service-item {
+      display: flex; gap: 16px; align-items: center;
+      background: var(--white); border: 1px solid var(--border);
+      padding: 14px 18px; cursor: pointer;
+      transition: border-color .2s, box-shadow .2s, transform .15s;
+    }
+    .service-item:hover { border-color: var(--crimson); box-shadow: 0 2px 14px rgba(165,28,48,.08); transform: translateX(4px); }
+    .service-num { font-family: 'Libre Baskerville', serif; font-size: 18px; font-weight: 700; color: var(--border); flex-shrink: 0; transition: color .2s; }
+    .service-item:hover .service-num { color: var(--crimson); }
+    .service-text { font-size: 15px; color: var(--mid); line-height: 1.5; }
+  </style>
+</head>
+<body>
+<div class="slide">
+  <div class="top-bar"></div>
+  <div class="header-band">
+    <span class="institution">Presidencia del Consejo de Ministros — PCM</span>
+    <span class="article-label">Artículo 7°</span>
+  </div>
+
+  <div class="content">
+    <div class="tag animate-child" style="animation-delay:.05s">Gestión</div>
+    <h2 class="animate-child" style="animation-delay:.1s">Artículo 7° — Portal de Software Público Peruano</h2>
+    <div class="divider animate-child" style="animation-delay:.15s"></div>
+
+    <div class="two-col animate-child" style="animation-delay:.2s">
+      <div>
+        <p style="margin-bottom:20px; font-size:15px;">Plataforma oficial administrada por la Secretaría de Gobierno Digital. Punto central de acceso al ecosistema de software público del Estado.</p>
+        <div class="service-list">
+          <div class="service-item"
+            data-tip-tag="Servicio 01"
+            data-tip-title="Catálogo de SPP"
+            data-tip-body="Listado completo de todo el software público disponible. Permite filtrar por categoría, entidad titular, tecnología y funcionalidad. Todo software en el portal es considerado SPP.">
+            <span class="service-num">01</span>
+            <span class="service-text">Catálogo de software disponible para descarga</span>
+          </div>
+          <div class="service-item"
+            data-tip-tag="Servicio 02"
+            data-tip-title="Formularios de registro y solicitud"
+            data-tip-body="Formularios estandarizados para dos flujos: (a) registrar nuevo software para publicación (Art. 13°) y (b) solicitar acceso a software ya publicado (Art. 12°). Ambos quedan registrados en el sistema.">
+            <span class="service-num">02</span>
+            <span class="service-text">Formularios de registro y solicitud de software</span>
+          </div>
+          <div class="service-item"
+            data-tip-tag="Servicio 03"
+            data-tip-title="Registro de responsables"
+            data-tip-body="Directorio de los funcionarios responsables designados por cada entidad titular. Permite identificar el punto de contacto para cada software publicado y gestionar actualizaciones de versiones.">
+            <span class="service-num">03</span>
+            <span class="service-text">Registro de responsables por entidad</span>
+          </div>
+          <div class="service-item"
+            data-tip-tag="Servicio 04"
+            data-tip-title="Servicios adicionales"
+            data-tip-body="Servicios complementarios según necesidad: repositorios de código fuente, plataforma de documentación, comunidades de usuarios, reporte de incidencias y redes de cooperación multinacional.">
+            <span class="service-num">04</span>
+            <span class="service-text">Servicios adicionales y soporte colaborativo</span>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="highlight-box" style="margin-bottom:16px;">
+          <h3>Administración</h3>
+          <p>La Secretaría de Gobierno Digital administra, valida y mantiene el portal. Toda publicación requiere aprobación previa antes de quedar disponible en el catálogo público.</p>
+        </div>
+        <button class="info-trigger" onclick="document.getElementById('modal-portal').classList.add('open')">
+          Ver flujo de validación
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal-overlay" id="modal-portal">
+    <div class="modal-box">
+      <button class="modal-close" onclick="document.getElementById('modal-portal').classList.remove('open')">&times;</button>
+      <div class="modal-label">Flujo interno</div>
+      <div class="modal-title">Proceso de validación del Portal</div>
+      <div class="divider" style="margin:12px 0 18px;"></div>
+      <div class="modal-body">
+        <p>Antes de que un software quede disponible en el catálogo, la Secretaría de Gobierno Digital realiza las siguientes verificaciones:</p>
+        <ul>
+          <li>Revisión de la documentación técnica y legal presentada.</li>
+          <li>Verificación de la titularidad y licencia del software.</li>
+          <li>Comprobación de que el código fuente está completo y funcional.</li>
+          <li>Aprobación formal y publicación en el catálogo público.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span class="footer-left">Software Público Peruano</span>
+    <div class="nav-links"><a href="slide08.html">Anterior</a><a href="slide10.html">Siguiente</a></div>
+    <span class="slide-num">09 / 15</span>
+  </div>
+</div>
+<script src="tooltip.js"></script>
+</body>
+</html>
